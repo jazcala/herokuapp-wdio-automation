@@ -8,7 +8,7 @@ package-lock.json
 /test-results/
 /logs/
 /allure-results/
-/junit-reports/
+/allure-report/
 /errorShots/
 /videos/
 /test/specs/__snapshots__/
