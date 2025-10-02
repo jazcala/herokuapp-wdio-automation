@@ -1,0 +1,36 @@
+# Dependency Directory & Lock Files
+# -----------------------------------
+/node_modules
+package-lock.json
+
+# WebdriverIO / Testing Output
+# -----------------------------------
+/test-results/
+/logs/
+/allure-results/
+/junit-reports/
+/errorShots/
+/videos/
+/test/specs/__snapshots__/
+
+#Compiled & Transpiled Code
+# -----------------------------------
+/dist/
+/build/
+/out/
+*.js
+
+# Temporary & Cache Files
+# -----------------------------------
+# Custom temporary folder
+/.tem/
+
+# Common log and temp files
+*.tmp
+*.log
+npm-debug.log*
+
+# OS and IDE Files
+# -----------------------------------
+.DS_Store
+.vscode/
